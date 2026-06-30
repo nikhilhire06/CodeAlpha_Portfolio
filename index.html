@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Hire | Aspiring Frontend Developer</title>
+  <meta name="description" content="Portfolio of Nikhil Hire — Information Technology student, aspiring frontend developer, C++ & DSA enthusiast." />
+
+  <!-- Fonts: Space Grotesk (display), Inter (body), JetBrains Mono (code/utility) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Nikhil<span class="logo-dot">.</span>Hire<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+
+      <div class="hero-container">
+        <div class="hero-text fade-in">
+          <p class="eyebrow">// 01. introduction</p>
+          <h1 class="hero-name">Nikhil Hire</h1>
+          <h2 class="hero-typing">
+            <span id="typedText"></span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p class="hero-desc">
+            I'm a second-year Information Technology student who enjoys turning ideas into
+            responsive, interactive interfaces — and sharpening my problem-solving with C++ and
+            Data Structures &amp; Algorithms along the way.
+          </p>
+
+          <div class="hero-actions">
+            <a href="assets/resume.pdf" class="btn btn-primary" download>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-in">
+          <!-- Signature element: a faux code editor window typing out a "developer object" -->
+          <div class="editor-window">
+            <div class="editor-titlebar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="editor-filename">developer.js</span>
+            </div>
+            <div class="editor-body">
+<pre><code><span class="tok-keyword">const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-prop">name</span>: <span class="tok-string">'Nikhil Hire'</span>,
+  <span class="tok-prop">role</span>: <span class="tok-string">'IT Student'</span>,
+  <span class="tok-prop">focus</span>: [<span class="tok-string">'HTML'</span>, <span class="tok-string">'CSS'</span>, <span class="tok-string">'JS'</span>],
+  <span class="tok-prop">learning</span>: [<span class="tok-string">'C++'</span>, <span class="tok-string">'DSA'</span>],
+  <span class="tok-prop">status</span>: <span class="tok-string">'open_to_opportunities'</span>,
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about" id="about">
+      <div class="section-container">
+        <p class="eyebrow">// 02. about</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-card fade-in">
+          <div class="about-grid">
+            <div class="about-block">
+              <h3 class="about-heading">Who I am</h3>
+              <p>
+                A second-year Information Technology student with a genuine curiosity for how
+                the web works — from the first line of HTML to the last pixel of a polished UI.
+              </p>
+            </div>
+            <div class="about-block">
+              <h3 class="about-heading">What I enjoy</h3>
+              <p>
+                Building responsive, interactive, and visually appealing websites, and solving
+                algorithmic problems that train me to think in clean, efficient logic.
+              </p>
+            </div>
+            <div class="about-block">
+              <h3 class="about-heading">Where I'm headed</h3>
+              <p>
+                Growing into a confident frontend developer — strong in fundamentals, comfortable
+                with modern tooling, and ready to contribute to real-world products.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="skills" id="skills">
+      <div class="section-container">
+        <p class="eyebrow">// 03. skills</p>
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17.5 7H8l.3 3h8.9l-.6 6.3L12 17.7l-4.5-1.4-.3-3.2" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+          </div>
+
+          <div class="skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16.5 7h-9l.25 2.5h8.3L15.4 17l-3.4 1-3.4-1-.2-2.4" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+          </div>
+
+          <div class="skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 17V9m0 8c0 1.1-.6 1.6-1.5 1.6S5 17.8 5 16.6M15.5 9c2 0 3 .9 3 2.2 0 1.1-.7 1.7-1.6 1.9 1 .2 1.9.9 1.9 2.1 0 1.4-1.1 2.3-3.1 2.3-1.2 0-2.1-.3-2.7-.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+          </div>
+
+          <div class="skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l8 4.6v10.8L12 22l-8-4.6V6.6L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14.5 9.3a3 3 0 100 5.4M16.5 10.3v3.4M19 10.3v3.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="skill-name">C++</h3>
+          </div>
+
+          <div class="skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="5" cy="6" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="5" cy="18" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 8.2V15.8M7 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="skill-name">DSA</h3>
+          </div>
+
+          <div class="skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="skill-name">Git &amp; GitHub</h3>
+            <span class="skill-tag">Learning</span>
+          </div>
+
+          <div class="skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="12" height="8" rx="1.5" stroke="currentColor" stroke-width="1.6"/><rect x="9" y="13" width="12" height="8" rx="1.5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3 class="skill-name">Responsive Design</h3>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section class="projects" id="projects">
+      <div class="section-container">
+        <p class="eyebrow">// 04. projects</p>
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+
+          <article class="project-card fade-in">
+            <div class="project-tabbar">
+              <span class="project-tab">image-gallery.html</span>
+            </div>
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice"><rect width="200" height="120" fill="none"/><rect x="14" y="14" width="70" height="50" rx="4" stroke="currentColor" stroke-width="2"/><rect x="94" y="14" width="92" height="50" rx="4" stroke="currentColor" stroke-width="2"/><rect x="14" y="74" width="92" height="32" rx="4" stroke="currentColor" stroke-width="2"/><rect x="116" y="74" width="70" height="32" rx="4" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Image Gallery</h3>
+              <p class="project-desc">
+                A responsive image gallery with category filtering and a lightbox-style preview,
+                focused on smooth grid layout and clean interaction.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn-mini" aria-label="View source on GitHub">GitHub</a>
+                <a href="#" class="btn-mini btn-mini-filled" aria-label="View live demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card fade-in">
+            <div class="project-tabbar">
+              <span class="project-tab">calculator.js</span>
+            </div>
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice"><rect x="55" y="10" width="90" height="100" rx="6" stroke="currentColor" stroke-width="2"/><rect x="65" y="20" width="70" height="22" rx="2" stroke="currentColor" stroke-width="2"/><circle cx="75" cy="58" r="6" stroke="currentColor" stroke-width="2"/><circle cx="100" cy="58" r="6" stroke="currentColor" stroke-width="2"/><circle cx="125" cy="58" r="6" stroke="currentColor" stroke-width="2"/><circle cx="75" cy="80" r="6" stroke="currentColor" stroke-width="2"/><circle cx="100" cy="80" r="6" stroke="currentColor" stroke-width="2"/><circle cx="125" cy="80" r="6" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Calculator</h3>
+              <p class="project-desc">
+                A keyboard-friendly calculator handling standard arithmetic, edge cases like
+                divide-by-zero, and a clear, accessible button layout.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn-mini" aria-label="View source on GitHub">GitHub</a>
+                <a href="#" class="btn-mini btn-mini-filled" aria-label="View live demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card fade-in">
+            <div class="project-tabbar">
+              <span class="project-tab">portfolio.html</span>
+            </div>
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice"><rect x="20" y="14" width="160" height="92" rx="6" stroke="currentColor" stroke-width="2"/><line x1="20" y1="34" x2="180" y2="34" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="24" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="42" cy="24" r="3" stroke="currentColor" stroke-width="1.5"/><rect x="34" y="46" width="40" height="40" rx="4" stroke="currentColor" stroke-width="2"/><line x1="86" y1="50" x2="160" y2="50" stroke="currentColor" stroke-width="2"/><line x1="86" y1="62" x2="160" y2="62" stroke="currentColor" stroke-width="2"/><line x1="86" y1="74" x2="140" y2="74" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-desc">
+                This very site — a dark, editor-inspired personal portfolio built from scratch
+                with semantic HTML, modular CSS, and vanilla JavaScript.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn-mini" aria-label="View source on GitHub">GitHub</a>
+                <a href="#" class="btn-mini btn-mini-filled" aria-label="View live demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section class="education" id="education">
+      <div class="section-container">
+        <p class="eyebrow">// 05. education</p>
+        <h2 class="section-title">Education</h2>
+
+        <!-- Styled as a git commit log, echoing the "Git & GitHub" skill -->
+        <div class="git-log fade-in">
+          <div class="git-log-header">
+            <span class="git-dot"></span> git log --education
+          </div>
+          <div class="commit">
+            <div class="commit-graph" aria-hidden="true"><span class="commit-node"></span><span class="commit-line"></span></div>
+            <div class="commit-content">
+              <p class="commit-msg">Bachelor of Technology — Information Technology</p>
+              <p class="commit-meta">In progress · Year 2 of 4</p>
+              <p class="commit-detail">
+                Building a foundation across programming, data structures, and web technologies,
+                with a growing focus on frontend development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact" id="contact">
+      <div class="section-container">
+        <p class="eyebrow">// 06. contact</p>
+        <h2 class="section-title">Get In Touch</h2>
+
+        <div class="contact-grid">
+          <div class="contact-info fade-in">
+            <p class="contact-lead">
+              Have a project, opportunity, or just want to talk frontend &amp; DSA? My inbox is open.
+            </p>
+
+            <a class="contact-item" href="mailto:nikhil.hire@example.com">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              nikhil.hire@example.com
+            </a>
+
+            <a class="contact-item" href="#" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.03a9.4 9.4 0 015 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0012 2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+              </span>
+              github.com/nikhilhire
+            </a>
+
+            <a class="contact-item" href="#" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 10.5v6M7.5 7.6v.01M11.5 16.5v-4c0-1.2.8-2 2-2s2 .8 2 2v4M11.5 12.5v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              linkedin.com/in/nikhilhire
+            </a>
+          </div>
+
+          <form class="contact-form fade-in" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>&copy; 2026 Nikhil Hire. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
